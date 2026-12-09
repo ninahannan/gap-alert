@@ -2,7 +2,7 @@ name: Harga GAP ke Telegram
 
 on:
   schedule:
-    - cron: "17,37,57 * * * *"
+    - cron: "0,20,40 * * * *"
     - cron: "1 16 * * *"
   workflow_dispatch:
 
